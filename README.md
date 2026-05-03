@@ -1,16 +1,23 @@
-## Hi there 👋
+### 嗨 这里是《运行时记录》的作者
 
-<!--
-**SpaceshiptoMoon/SpaceshiptoMoon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 深圳 · 研二实习生
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**目前在做**  
+后端开发 + 大模型开发
+
+**日常状态**  
+写接口 → 调参数 → 查日志 → 写笔记 → 循环 🔄
+
+**这个 GitHub 里有什么**  
+-  大模型技术相关  
+-  小工具（能跑就行）  
+-  个人 RAG 和 Agent 项目  
+
+**偶尔在掘金写写专栏**  
+📝 《运行时记录》—— 一些运行时产生的记录
+
+---
+
+🐎 马年小目标：少报错，多毕业。
